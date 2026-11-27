@@ -1,0 +1,14 @@
+# outputs
+results/
+*.mat
+!data/README.md
+
+# MATLAB
+*.asv
+*.m~
+slprj/
+codegen/
+
+# OS
+Thumbs.db
+.DS_Store
