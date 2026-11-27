@@ -12,3 +12,6 @@ codegen/
 # OS
 Thumbs.db
 .DS_Store
+
+# logs
+*.log
