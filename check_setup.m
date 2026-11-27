@@ -7,8 +7,12 @@ function check_setup()
     root = fileparts(mfilename('fullpath'));
     fprintf('\n--- NLTR baseline: environment check ---\n');
 
-    v = ver('MATLAB');
-    fprintf('MATLAB            : %s  (%s)\n', v.Release, version);
+    try
+        rel = matlabRelease.Release;
+    catch
+        v = ver('MATLAB'); rel = v.Release;   %#ok<VERMATLAB>
+    end
+    fprintf('MATLAB            : %s  (%s)\n', rel, version);
 
     if license('test','Distrib_Computing_Toolbox') == 1
         fprintf('Parallel Toolbox  : available\n');
