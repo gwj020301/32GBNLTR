@@ -1,0 +1,9 @@
+
+=== NLTR | WDC_C1 | mode=fast ===
+size       : 100 x 100 x 100
+sigma(0-255): 40
+outer=2  inner_TR=100  K=200  step=5  rank=[9 3 3]
+[警告: Parallel pool unavailable; NLTR will run serially (slow).] 
+[> 位置：run_nltr_baseline (第 73 行)] 
+done in 1178.5 s | MPSNR = 25.63 dB | NaN = 0
+saved : results\WDC_C1\NLTR.mat

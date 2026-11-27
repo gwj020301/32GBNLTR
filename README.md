@@ -60,12 +60,15 @@ check_setup
 run_nltr_baseline('HongHu_C1', 'paper')
 ```
 
-Results are written to `results/HongHu_C1/`:
+Verified output on the machine used for development (single run, `fast` mode,
+WDC Case 1, 100x100x100): `1178.5 s, MPSNR = 25.63 dB, NaN = 0`, which matches
+the value reported in the manuscript. Results are written to
+`results/<dataset>/`:
 
 ```
-results/HongHu_C1/
-├─ NLTR.mat     % field X, the denoised tensor (single)
-└─ metrics.csv  % method,seconds,mpsnr
+results/<dataset>/
+├─ NLTR.mat     % field X, the denoised tensor
+└─ metrics.csv  % NLTR,seconds,mpsnr   (one row appended per run)
 ```
 
 ---

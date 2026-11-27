@@ -68,9 +68,11 @@ function run_nltr_baseline(dataset, mode, dataRoot, outRoot)
     %% ---- parallel pool ----------------------------------------------------
     try
         pool = gcp('nocreate');
-        if isempty(pool), parpool('local'); end
-    catch
-        warning('Parallel pool unavailable; NLTR will run serially (slow).');
+        if isempty(pool), pool = parpool('Processes'); end
+        fprintf('parallel pool : %d workers\n', pool.NumWorkers);
+    catch ME
+        warning('run_nltr_baseline:noPool', ...
+            'Parallel pool unavailable (%s); NLTR will run serially.', ME.message);
     end
 
     %% ---- run --------------------------------------------------------------
