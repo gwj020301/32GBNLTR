@@ -1,7 +1,6 @@
 # outputs
-results/
-*.mat
-!data/README.md
+results/*
+!results/.gitkeep
 
 # MATLAB
 *.asv
@@ -9,9 +8,9 @@ results/
 slprj/
 codegen/
 
+# logs
+*.log
+
 # OS
 Thumbs.db
 .DS_Store
-
-# logs
-*.log
